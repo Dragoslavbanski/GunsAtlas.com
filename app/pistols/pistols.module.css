@@ -1,0 +1,302 @@
+
+.page {
+  background: #0b0b0b;
+  min-height: 100vh;
+  color: #f2f2f2;
+}
+
+.pageLogo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 40px 120px;
+}
+
+.container h1 {
+  color: #dfc263;
+  font-family: var(--font-sora);
+  font-size: 56px;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 1px;
+  margin: 0 0 30px;
+}
+
+.container p {
+  max-width: 900px;
+  margin: 0 auto 35px;
+  text-align: center;
+  font-size: 20px;
+  line-height: 1.9;
+  color: #d6d6d6;
+}
+
+/* Основен текст в секциите */
+
+.container section p {
+  max-width: 900px;
+  margin: 0 auto 28px;
+  text-align: left;
+  font-size: 20px;
+  line-height: 1.75;
+  color: #d6d6d6;
+}
+
+/* Hero Info */
+
+.heroInfo {
+  background: #0b0b0b;
+  padding: 32px 20px 40px;
+  text-align: center;
+  border-top: 1px solid #1d1d1d;
+  border-bottom: 1px solid #1d1d1d;
+}
+
+.heroInfo p {
+  margin: 0;
+  color: #d7c08b;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
+
+/* Table of Contents */
+
+.container nav {
+  margin: 70px 0;
+  padding: 35px 40px;
+  background: #141414;
+  border: 1px solid #2a2a2a;
+  border-radius: 16px;
+}
+
+.container nav h2 {
+  color: #dfc263;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.container h3 {
+  color: #dfc263;
+  font-size: 28px;
+  font-weight: 600;
+  margin: 50px 0 20px;
+  letter-spacing: 0.5px;
+}
+
+.container nav ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.container nav li {
+  margin: 10px 0;
+}
+
+.container nav a {
+  color: #d8d8d8;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.container nav a:hover {
+  color: #dfc263;
+}
+
+/* Divider */
+
+.container hr {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    #7d6730,
+    transparent
+  );
+  margin: 60px 0;
+}
+
+/* Sections */
+
+.container section {
+  margin-bottom: 70px;
+}
+
+.container section h2 {
+  color: #dfc263;
+  font-size: 36px;
+  margin-bottom: 22px;
+}
+/* Pistol Images */
+
+.pistolImage {
+  display: block;
+  width: 55%;
+  height: auto;
+  margin: 35px auto;
+  border-radius: 8px;
+}
+
+/* Основни компоненти на пистолета */
+
+.componentsSection {
+  max-width: 1000px;
+  margin: 80px auto 0;
+}
+
+.componentsSection > h3 {
+  color: #dfc263;
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.componentsSection > p {
+  max-width: 900px;
+  margin: 0 0 40px;
+  text-align: left;
+  font-size: 19px;
+  line-height: 1.8;
+  color: #d6d6d6;
+}
+
+.componentsList {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.componentItem {
+  padding: 0 0 25px 24px;
+  border-left: 2px solid #7d6730;
+  border-bottom: 1px solid #292929;
+}
+
+.componentItem h4 {
+  color: #dfc263;
+  font-family: var(--font-sora);
+  font-size: 28px;
+  font-weight: 600;
+  text-align: center;
+  margin: 0 0 20px;
+  letter-spacing: 0.5px;
+}
+
+.componentItem p {
+  max-width: 900px;
+  margin: 0;
+  color: #c9c9c9;
+  font-size: 17px;
+  line-height: 1.85;
+  text-align: left;
+}
+
+
+
+
+/* Glock 26 Gen4 */
+
+.glockSection {
+  max-width: 1200px;
+  margin: 90px auto 70px;
+}
+
+.glockSection h3 {
+  color: #dfc263;
+  font-family: var(--font-sora);
+  font-size: 30px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.glockImages {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  align-items: center;
+}
+
+.glockImageWrapper {
+  min-width: 0;
+}
+
+.glockImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.glockImageWrapper:first-child .glockImage {
+  transform: scale(1.12);
+}
+
+.glockImageWrapper:last-child .glockImage {
+  transform: scale(0.98);
+}
+
+@media (max-width: 768px) {
+  .glockImages {
+    grid-template-columns: 1fr;
+  }
+
+  .glockImageWrapper .glockImage {
+    transform: none;
+  }
+}
+
+.glockDescription {
+  max-width: 900px;
+  margin: 40px auto 60px;
+}
+
+.glockDescription p {
+  margin: 0 0 24px;
+  color: #d6d6d6;
+  font-size: 18px;
+  line-height: 1.85;
+  text-align: left;
+}
+
+.glockDescription strong {
+  color: #d7c08b;
+  font-weight: 600;
+}
+.glockTerm {
+  color: #d7c08b;
+  font-weight: 600;
+}
+/* Технически описания на Glock */
+
+.glockTechnicalDetails {
+  max-width: 900px;
+  margin: 50px auto 60px;
+}
+
+.glockTechnicalDetails article {
+  margin-bottom: 35px;
+}
+
+.container section .glockTechnicalDetails p {
+  max-width: 900px;
+  margin: 0 auto 28px;
+  text-align: left;
+  font-size: 20px;
+  line-height: 1.75;
+  color: #d6d6d6;
+}
+
+.glockTechnicalDetails .glockTerm {
+  color: #d7c08b;
+  font-weight: 600;
+}

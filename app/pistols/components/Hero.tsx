@@ -1,0 +1,22 @@
+
+import Image from "next/image";
+import styles from "./Hero.module.css";
+
+export default function Hero() {
+  return (
+    <section className={styles.hero}>
+      <Image
+        src="/images/heroes/pistols-hero.png"
+        alt="GunsAtlas - Pistols"
+        className={styles.image}
+        width={1920}
+        height={800}
+        priority
+      />
+
+      <div className={styles.overlay}></div>
+
+      <div className={styles.bottomFade}></div>
+    </section>
+  );
+}
