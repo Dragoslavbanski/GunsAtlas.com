@@ -8,6 +8,18 @@ const theoryItems = [
     id: "pistol-construction",
     title: "Конструкция и основни елементи на пистолетите",
   },
+  {
+  id: "pistol-trigger-mechanisms",
+  title: "Основни видове ударно-спускови механизми (УСМ) при пистолетите",
+},
+{
+  id: "pistol-automatic-systems",
+  title: "Основни системи на автоматиката и заключване на затвора при пистолетите",
+},
+{
+  id: "pistol-safety-mechanisms",
+  title: "Основни видове предпазители при пистолетите",
+},
 ];
 
 export default function TableOfContents() {

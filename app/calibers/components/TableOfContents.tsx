@@ -66,6 +66,10 @@ export const theoryItems = [
 ];
 export const centerfireItems = [
   {
+  id: "4-6x30-hk",
+  title: "4,6×30 mm Heckler & Koch",
+},
+  {
     id: "5-45x18-mpc",
     title: "5.45×18 mm МПЦ",
   },
@@ -73,6 +77,10 @@ export const centerfireItems = [
     id: "5-7x28",
     title: "5.7×28 mm (SS190)",
   },
+  {
+  id: "5-8x21-dap92",
+  title: "5,8×21 mm DAP92",
+},
   {
   id: "6-35-browning",
   title: "6.35×15.5 mm HR (6.35 Browning / .25 ACP)",

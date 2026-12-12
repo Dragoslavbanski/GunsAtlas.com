@@ -1,0 +1,56 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: calc(100vw * 920 / 1644 + 105px);
+  background: #000;
+  overflow: hidden;
+}
+
+.image {
+  position: absolute;
+  top: 53px;
+  left: 0;
+  width: 100%;
+  height: calc(100% - 105px);
+  object-fit: contain;
+  object-position: center center;
+  transform: scale(0.93);
+}
+
+/* Overlay */
+
+.overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0),
+    rgba(0, 0, 0, 0.03),
+    rgba(0, 0, 0, 0.12)
+  );
+
+  pointer-events: none;
+}
+
+/* Bottom Fade */
+
+.bottomFade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 140px;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(11, 11, 11, 0) 0%,
+    rgba(11, 11, 11, 0.03) 55%,
+    rgba(11, 11, 11, 0.08) 75%,
+    rgba(11, 11, 11, 0.20) 88%,
+    rgba(11, 11, 11, 0.45) 96%,
+    #0b0b0b 100%
+  );
+
+  pointer-events: none;
+}

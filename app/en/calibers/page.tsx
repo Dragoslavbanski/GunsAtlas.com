@@ -1549,6 +1549,185 @@ export default function EnglishCalibersPage() {
   as <strong>.45 ACP</strong> and many others.
 </p>
 
+<Section
+  id="4-6x30-hk"
+  title="4.6×30 mm Heckler & Koch"
+>
+  <img
+    src="/images/calibers/cartridges/4.6x30mm HK.jpg"
+    alt="4.6×30 mm Heckler & Koch"
+    style={{
+      width: "40%",
+      height: "auto",
+      display: "block",
+      margin: "0 auto 30px auto",
+    }}
+  />
+
+  <p>
+    <em>
+      A German small-caliber, high-velocity cartridge developed for the PDW
+      concept and the Heckler & Koch MP7 weapon system.
+    </em>
+  </p>
+
+  <p>
+    <strong>4.6×30 mm HK</strong> is a small-caliber, centerfire cartridge
+    developed by the German company <strong>Heckler & Koch</strong> for a
+    compact automatic weapon in the PDW (Personal Defense Weapon) category.
+    The main objective was to create a lightweight and compact cartridge
+    with high muzzle velocity, low recoil impulse, and good effectiveness
+    against certain types of individual ballistic protection.
+  </p>
+
+  <p>
+    Development began in the early 1990s in response to requirements for a
+    new generation of personal defense weapons. In 1994, the 4.6 mm caliber
+    was selected, and the first cartridges were produced in 1995.
+    Subsequently, the cartridge became the standard ammunition for the
+    <strong>HK MP7</strong> weapon system.
+  </p>
+
+  <h3>Development History</h3>
+
+  <p>
+    In the early 1990s, Heckler & Koch began developing a new compact weapon
+    intended for military personnel whose duties did not require a standard
+    assault rifle, but who needed a more effective means of defense than a
+    conventional service pistol.
+  </p>
+
+  <p>
+    The project was part of the PDW concept, which emphasizes compact
+    dimensions, low weight, and the ability to penetrate modern forms of
+    individual protection.
+  </p>
+
+  <p>
+    After evaluating several different calibers, 4.6 mm was selected in
+    1994. This laid the foundation for a new cartridge specifically
+    developed for the future HK MP7.
+  </p>
+
+  <h3>Design and Characteristics</h3>
+
+  <p>
+    The 4.6×30 mm has a bottlenecked case with a reduced neck diameter and
+    a rimless design with a rebated rim. The case is made of brass.
+  </p>
+
+  <p>
+    The bullet has a small diameter and relatively low mass. Depending on
+    its intended purpose, different bullet designs are used, including
+    hard-core projectiles, full metal jacket bullets, specialized police
+    variants, and subsonic ammunition.
+  </p>
+
+  <p>
+    One of its characteristic features is its high muzzle velocity, which
+    exceeds 700 m/s in some variants.
+  </p>
+
+  <h3>Primary Weapon – HK MP7</h3>
+
+  <img
+    src="/images/calibers/cartridges/H K PM7.jpg"
+    alt="HK MP7"
+    style={{
+      width: "45%",
+      height: "auto",
+      display: "block",
+      margin: "0 auto 30px auto",
+    }}
+  />
+
+  <p>
+    The primary weapon for which the cartridge was developed is the
+    <strong>HK MP7</strong>, a compact automatic weapon in the PDW category,
+    designed by Heckler & Koch.
+  </p>
+
+  <p>
+    The MP7 uses a gas-operated mechanism and a rotating bolt locking
+    system. It is available with magazines holding 20, 30, or 40 rounds.
+  </p>
+
+  <p>
+    The weapon system is intended primarily for military and specialized
+    police units.
+  </p>
+
+  <h3>Ballistics and Applications</h3>
+
+  <p>
+    The cartridge is characterized by high muzzle velocity and relatively
+    low bullet mass. This allows for a flatter trajectory and reduced
+    recoil compared with many standard pistol cartridges.
+  </p>
+
+  <p>
+    Some variants with specialized cores are designed to provide increased
+    penetration against individual ballistic protection. At the same time,
+    ammunition is also produced for training, police use, and shooting at
+    unprotected targets.
+  </p>
+
+  <p>
+    The primary application of 4.6×30 mm is in military and police weapon
+    systems, particularly the HK MP7. Civilian firearms are also available
+    in this caliber, such as the CMMG FourSix platform, demonstrating that
+    the cartridge is not limited exclusively to military use.
+  </p>
+
+  <h3>Advantages and Disadvantages</h3>
+
+  <p>
+    The main advantages of 4.6×30 mm are the small size and low weight of
+    the cartridge, high muzzle velocity, and relatively low recoil impulse.
+  </p>
+
+  <p>
+    Its disadvantages include limited availability, its specialized
+    purpose, and the smaller number of firearms and ammunition options
+    compared with common pistol calibers.
+  </p>
+
+  <h3>Interesting Fact</h3>
+
+  <p>
+    The 4.6×30 mm was developed as a competitor to the Belgian
+    <strong>5.7×28 mm FN</strong>. Both cartridges were designed for a
+    similar concept and are among the best-known representatives of
+    small-caliber, high-velocity ammunition developed for PDWs
+    (Personal Defense Weapons).
+  </p>
+
+  <TechnicalData
+    language="en"
+    title="4.6×30 mm Heckler & Koch"
+    data={[
+      ["Designation", "4.6×30 mm HK"],
+      ["Country of origin", "Germany"],
+      ["Developer", "Heckler & Koch"],
+      ["Introduced", "1999"],
+      ["Type", "Centerfire cartridge"],
+      [
+        "Case design",
+        "Rimless, bottlenecked, with a rebated rim",
+      ],
+      ["Case material", "Brass"],
+      ["Case length", "30.50 mm"],
+      ["Overall length", "38.50 mm"],
+      ["Bullet diameter", "4.65 mm"],
+      ["Bullet weight", "Varies by type – approximately 1.7–5.0 g"],
+      ["Muzzle velocity", "Approximately 600–725 m/s"],
+      ["Muzzle energy", "Approximately 400–500 J"],
+      ["Primary firearm", "HK MP7"],
+      ["Primary application", "Military and police PDW systems"],
+    ]}
+    note="Ballistic values are approximate and depend on the specific ammunition type and test configuration. Dimensions are based on CIP data."
+  />
+</Section>
 
   <Section
     id="5-45x18-mpc"
@@ -2226,6 +2405,192 @@ export default function EnglishCalibersPage() {
       ["Year developed", "1990"],
     ]}
   />
+</Section>
+<Section
+  id="5-8x21-dap92"
+  title="5.8×21 mm DAP92"
+>
+  <img
+    src="/images/calibers/cartridges/5.8x21mm DCV05.jpg"
+    alt="5.8×21 mm DAP92"
+    style={{
+      width: "40%",
+      height: "auto",
+      display: "block",
+      margin: "0 auto 30px auto",
+    }}
+  />
+
+  <p>
+    <em>
+      A Chinese small-caliber military cartridge developed for the QSZ-92
+      pistol, based on the concept of enhanced penetration capability in a
+      compact firearm.
+    </em>
+  </p>
+
+  <p>
+    <strong>5.8×21 mm DAP92</strong> is a Chinese centerfire pistol cartridge
+    developed in the 1990s for military small arms. It was designed to provide
+    high muzzle velocity and enhanced penetration against certain types of
+    personal protective equipment while retaining the compact dimensions of
+    a pistol cartridge.
+  </p>
+
+  <p>
+    Development began around 1994, and the primary firearm for which it was
+    designed is the Chinese <strong>QSZ-92</strong> semiautomatic pistol.
+    The cartridge is also known by the designation <strong>DAP92-5.8</strong>.
+  </p>
+
+  <h3>Development History</h3>
+
+  <p>
+    In the early 1990s, China began developing a new generation of small-caliber
+    ammunition for its armed forces. The 5.8×21 mm DAP92 was developed as part
+    of this program.
+  </p>
+
+  <p>
+    One of the main objectives was to achieve improved effectiveness against
+    personal protective equipment, including military helmets and body armor.
+    Its development followed a concept similar to that of the Belgian
+    5.7×28 mm FN, but with different design and ballistic characteristics.
+  </p>
+
+  <p>
+    The 5.8 mm caliber was also selected because of its connection with the
+    new generation of Chinese military small-arms ammunition.
+  </p>
+
+  <h3>Design and Characteristics</h3>
+
+  <p>
+    The cartridge uses a rimless, bottlenecked case made of lacquered steel.
+    This design allows the use of a relatively long and narrow bullet.
+  </p>
+
+  <p>
+    The standard DAP92 variant has a bullet weight of approximately
+    <strong>3 g</strong> and a composite core consisting of a steel front
+    section and a lead rear section. This design is intended to improve
+    penetration while retaining the required bullet mass.
+  </p>
+
+  <p>
+    A subsonic variant, <strong>DCV05</strong>, was also developed for use
+    with firearms equipped with suppressors. It features a heavier bullet
+    and a muzzle velocity of approximately 290 m/s.
+  </p>
+
+  <h3>Primary Firearm – QSZ-92</h3>
+
+  <img
+    src="/images/calibers/cartridges/Q S Z 92.jpg"
+    alt="QSZ-92"
+    style={{
+      width: "45%",
+      height: "auto",
+      display: "block",
+      margin: "0 auto 30px auto",
+    }}
+  />
+
+  <p>
+    The primary firearm designed for this cartridge is the Chinese
+    <strong> QSZ-92</strong> semiautomatic pistol, also known as the Type 92.
+  </p>
+
+  <p>
+    The pistol was developed in the 1990s and adopted by the Chinese military.
+    Two main versions exist – the QSZ-92-5.8, chambered for the 5.8×21 mm
+    cartridge, and the QSZ-92-9, chambered for the widely used
+    9×19 mm Parabellum.
+  </p>
+
+  <p>
+    The 5.8×21 mm version is intended for military use, while the
+    9×19 mm variant is primarily aimed at law enforcement agencies and
+    the export market.
+  </p>
+
+  <h3>Ballistics and Applications</h3>
+
+  <p>
+    The standard DAP92 cartridge uses a bullet weighing approximately 3 g
+    with a muzzle velocity of around 480 m/s when fired from the QSZ-92
+    pistol. This produces a muzzle energy of approximately 345 J.
+  </p>
+
+  <p>
+    The small diameter, relatively high velocity, and bullet design are
+    intended to improve penetration against certain types of personal
+    protective equipment. Specialized sources report that the cartridge
+    can penetrate a Chinese steel military helmet under specific test
+    conditions.
+  </p>
+
+  <p>
+    The cartridge is intended primarily for military small-arms systems
+    and has not achieved widespread international distribution. It is
+    used in the QSZ-92 pistol as well as the Chinese QCW-05 submachine gun.
+  </p>
+
+  <h3>Advantages and Disadvantages</h3>
+
+  <p>
+    The main advantage of the 5.8×21 mm DAP92 is the combination of compact
+    dimensions, relatively high velocity, and a specialized bullet design
+    intended to provide enhanced penetration.
+  </p>
+
+  <p>
+    Its limitations include its specific military purpose, limited
+    production, and the lack of a widely established international
+    civilian market.
+  </p>
+
+  <h3>Interesting Fact</h3>
+
+  <p>
+    Unlike many other pistol cartridges, the 5.8×21 mm DAP92 was developed
+    as part of a broader Chinese concept involving small-caliber,
+    high-velocity ammunition. The same caliber was also adopted for
+    compact automatic firearms, making it an interesting example of
+    ammunition standardization across different types of small arms.
+  </p>
+
+  <TechnicalData
+    language="en"
+    title="5.8×21 mm DAP92"
+    data={[
+      ["Primary Designation", "5.8×21 mm DAP92"],
+      ["Country of Origin", "China"],
+      ["Developer", "Chinese arms industry"],
+      ["Development Began", "Around 1994"],
+      ["Type", "Centerfire pistol cartridge"],
+      ["Case Design", "Rimless, bottlenecked"],
+      ["Case Material", "Lacquered steel"],
+      ["Case Length", "21 mm"],
+      ["Overall Length", "32.5 mm"],
+      ["Bullet Diameter", "Approximately 6 mm"],
+      ["Standard Bullet Weight", "Approximately 3 g"],
+      ["Muzzle Velocity", "Approximately 480 m/s"],
+      ["Muzzle Energy", "Approximately 345 J"],
+      ["Primary Firearm", "QSZ-92"],
+      ["Other Firearms", "QCW-05"],
+      ["Primary Purpose", "Military use"],
+    ]}
+  />
+
+  <p>
+    <em>
+      Unlike the 4.6×30 mm cartridge, no freely available CIP or SAAMI
+      dimensional table exists for the 5.8×21 mm DAP92. The stated
+      geometric dimensions and ballistic figures are reference values
+      and should be considered approximate.
+    </em>
+  </p>
 </Section>
 <Section
   id="6-35-browning"
