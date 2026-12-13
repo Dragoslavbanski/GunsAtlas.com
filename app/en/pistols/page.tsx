@@ -1115,6 +1115,191 @@ export default function PistolsPage() {
                 safe condition.
               </p>
             </article>
+
+<section id="pistol-exploded-diagram">
+  <h2>Exploded Isometric Diagram of a Pistol</h2>
+
+  <div
+    style={{
+      width: "100%",
+      margin: "30px auto",
+      textAlign: "center",
+    }}
+  >
+    <Image
+      src="/images/pistols/Aksonometrichen%20EN.JPG"
+      alt="Exploded isometric diagram of the SIG Sauer P220"
+      width={1152}
+      height={864}
+      sizes="(max-width: 768px) 100vw, 1100px"
+      style={{
+        width: "90%",
+        height: "auto",
+        display: "block",
+        margin: "0 auto",
+      }}
+    />
+  </div>
+
+<h3>Construction and Components of the SIG Sauer P220</h3>
+
+<p>
+  The presented exploded isometric diagram of the <strong>SIG Sauer P220</strong> illustrates the pistol's construction in detail, showing its individual components and their arrangement. The numbered positions and accompanying legend make it possible to examine both the main structural assemblies and numerous individual parts involved in the operation of its various mechanisms.
+</p>
+
+<p>
+  Despite the large number of components and the complexity of its internal mechanisms, modern engineering design makes it possible to create highly reliable firearms that are also easy to disassemble, clean, and maintain. This is one of the key principles behind the development of modern pistols – combining a complex mechanical design with practicality and ease of use.
+</p>
+
+<p>
+  It is important to note that the image is primarily <strong>informational and illustrative in nature</strong>. It shows the firearm disassembled to a much greater extent than is required for routine cleaning and maintenance. For these purposes, standard field stripping, as specified by the manufacturer, is generally sufficient.
+</p>
+
+<p>
+  The complete disassembly of individual mechanisms and their components is a specialized task that requires technical knowledge, appropriate tools, and experience. Such procedures should be carried out by qualified gunsmiths when necessary for repair, diagnostics, or specialized maintenance.
+</p>
+
+</section>
+
+<section id="pistol-safety">
+  <h2>Safety in the Use, Carrying, and Storage of Pistols</h2>
+
+  <p>
+    A firearm is a mechanical device designed for a specific purpose, but its use requires knowledge, responsibility, and discipline. The risk of accidents largely depends on how the firearm is handled, stored, and controlled. Understanding and following the fundamental safety rules is essential for anyone who owns or handles a firearm.
+  </p>
+
+  <article>
+    <p>
+      <strong className={styles.glockTerm}>
+        Basic Rules for Safe Handling
+      </strong>
+    </p>
+
+    <p>
+      There are several fundamental principles that must be followed regardless of the type, model, or design of the pistol:
+    </p>
+
+    <p>
+      <strong className={styles.glockTerm}>Every firearm must be treated as if it were loaded.</strong> Even when it is believed to be unloaded, it must always be handled with due care, and its condition must be checked safely in accordance with the manufacturer's instructions.
+    </p>
+
+    <p>
+      <strong className={styles.glockTerm}>Never point the muzzle at another person or an animal.</strong> The firearm must only be pointed in a direction where an unintended discharge would not endanger people or cause unwanted consequences.
+    </p>
+
+    <p>
+      <strong className={styles.glockTerm}>Keep your finger outside the trigger guard until you have made the decision to fire.</strong> The finger should be placed on the trigger only immediately before firing, once the firearm is already pointed at the intended target.
+    </p>
+
+    <p>
+      <strong className={styles.glockTerm}>The condition of the firearm must be checked carefully.</strong> It is necessary to determine whether there is ammunition in the magazine and whether a cartridge is present in the chamber. This check must be performed with the muzzle pointed in a safe direction and in accordance with the instructions for the specific model.
+    </p>
+
+    <p>
+      <strong className={styles.glockTerm}>Jokes, demonstrations, and careless handling of firearms must never be allowed.</strong> Even when believed to be unloaded, a firearm must not be used for demonstrations, pointed at other people, or involved in actions that could be perceived as play.
+    </p>
+
+    <p>
+      <strong className={styles.glockTerm}>Never handle a firearm after consuming alcohol, narcotics, or intoxicating substances.</strong> These substances can impair judgment, coordination, and the ability to control one's actions.
+    </p>
+  </article>
+
+  <article>
+    <p>
+      <strong className={styles.glockTerm}>
+        Safety When Carrying and Storing a Firearm
+      </strong>
+    </p>
+
+    <p>
+      When carrying a firearm, both legal requirements and safety rules must be observed. The pistol must be carried in a manner that prevents unauthorized access, accidental dropping, or unintended trigger activation. Using a suitable holster is an important part of safe carry.
+    </p>
+
+    <p>
+      Storage is an equally important responsibility. Firearms and ammunition must be kept in a secure place, protected from unauthorized access, particularly by children and individuals who are not trained to handle them. Suitable options include lockable metal safes or specialized firearm storage cabinets. Measures must be taken to prevent both theft and accidental access by unauthorized persons.
+    </p>
+  </article>
+
+  <article>
+    <p>
+      <strong className={styles.glockTerm}>
+        Shooting Range Safety Rules
+      </strong>
+    </p>
+
+    <p>
+      A shooting range is a controlled environment where safety depends on following established rules and the instructions of the instructor or range officer.
+    </p>
+
+    <p>The fundamental principles include:</p>
+
+    <p>• Firearms must be pointed only at the designated target and in the direction of the firing area.</p>
+
+    <p>• A firearm may only be drawn, loaded, and used in designated areas and with the permission of the responsible person.</p>
+
+    <p>• Waving a firearm around, pointing it at other shooters, or turning around while holding a firearm is strictly prohibited.</p>
+
+    <p>• Shooters must not leave their firing position or move with a firearm unless this is explicitly part of the exercise and authorized by the instructor.</p>
+
+    <p>• When the command to cease fire is given, all activity must stop immediately. The firearm must be left in the condition and position specified by the instructor.</p>
+
+    <p>• Other participants' firearms must not be touched without their permission and without instructions from the responsible person.</p>
+
+    <p>• Appropriate hearing and eye protection must be worn.</p>
+
+    <p>
+      The rules of the specific shooting range always take precedence and must be followed by everyone present.
+    </p>
+  </article>
+
+  <article>
+    <p>
+      <strong className={styles.glockTerm}>
+        Training and Preparation
+      </strong>
+    </p>
+
+    <p>
+      Understanding the construction of a pistol and reading safety rules provide a good foundation, but they cannot replace practical training. Anyone interested in firearms or intending to own one is encouraged to complete a specialized course in safe firearm handling.
+    </p>
+
+    <p>
+      Such training introduces participants to the fundamental principles of safety, firearm design, storage rules, and applicable legal requirements. It is useful not only for prospective firearm owners but also for people who wish to expand their general knowledge and gain a better understanding of the responsibility associated with firearm use.
+    </p>
+  </article>
+
+  <article>
+    <p>
+      <strong className={styles.glockTerm}>
+        Legal Requirements
+      </strong>
+    </p>
+
+    <p>
+      The possession, carrying, storage, and use of firearms are regulated by law. In the Republic of Bulgaria, the primary legal act in this area is the <strong>Weapons, Ammunition, Explosives and Pyrotechnic Articles Act (ЗОБВВПИ)</strong>.
+    </p>
+
+    <p>
+      Every firearm owner or user must be familiar with the applicable legal requirements and comply with the conditions governing its acquisition, storage, carrying, transportation, and use.
+    </p>
+
+    <p>
+      Legislation may be amended and supplemented. Therefore, for specific questions, the current text of the law and the relevant secondary legislation should always be consulted.
+    </p>
+
+    <p>
+      The information provided by GunsAtlas is for educational and informational purposes only and does not constitute legal advice or replace applicable legislation.
+    </p>
+  </article>
+
+  <p>
+    <strong className={styles.glockTerm}>
+      Safe firearm handling is not a skill acquired once, but a lifelong habit.
+    </strong> It begins with the right attitude toward firearms and is based on consistency, self-control, and respect for the safety of others.
+  </p>
+</section>
+
+
           </section>
 
       

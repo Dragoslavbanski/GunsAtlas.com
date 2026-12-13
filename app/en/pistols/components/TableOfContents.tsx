@@ -19,6 +19,15 @@ const theoryItems = [
     id: "pistol-safety-mechanisms",
     title: "Main Types of Safety Mechanisms in Pistols",
   },
+
+  {
+    id: "pistol-exploded-diagram",
+    title: "Exploded Isometric Diagram of a Pistol",
+  },
+{
+  id: "pistol-safety",
+  title: "Safety in the Use, Carrying, and Storage of Pistols",
+},
 ];
 
 export default function TableOfContents() {

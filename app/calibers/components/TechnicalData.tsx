@@ -1,13 +1,16 @@
+
 type TechnicalDataProps = {
   title: string;
   data: [string, string][];
   language?: "bg" | "en";
+  note?: string;
 };
 
 export default function TechnicalData({
   title,
   data,
   language = "bg",
+  note,
 }: TechnicalDataProps) {
   const heading =
     language === "en"
@@ -77,6 +80,20 @@ export default function TechnicalData({
           </div>
         ))}
       </div>
+
+      {note && (
+        <p
+          style={{
+            width: "90%",
+            margin: "18px auto 10px auto",
+            color: "#aaa",
+            fontSize: "13px",
+            lineHeight: 1.6,
+          }}
+        >
+          {note}
+        </p>
+      )}
     </div>
   );
 }

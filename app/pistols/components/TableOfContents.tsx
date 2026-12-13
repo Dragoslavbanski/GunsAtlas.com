@@ -9,17 +9,29 @@ const theoryItems = [
     title: "Конструкция и основни елементи на пистолетите",
   },
   {
-  id: "pistol-trigger-mechanisms",
-  title: "Основни видове ударно-спускови механизми (УСМ) при пистолетите",
-},
-{
-  id: "pistol-automatic-systems",
-  title: "Основни системи на автоматиката и заключване на затвора при пистолетите",
-},
-{
-  id: "pistol-safety-mechanisms",
-  title: "Основни видове предпазители при пистолетите",
-},
+    id: "pistol-trigger-mechanisms",
+    title: "Основни видове ударно-спускови механизми (УСМ) при пистолетите",
+  },
+  {
+    id: "pistol-automatic-systems",
+    title: "Основни системи на автоматиката и заключване на затвора при пистолетите",
+  },
+  {
+    id: "pistol-safety-mechanisms",
+    title: "Основни видове предпазители при пистолетите",
+  },
+  {
+    id: "pistol-exploded-diagram",
+    title: "Аксонометричен чертеж на пистолет",
+  },
+  {
+    id: "pistol-safety",
+    title: "Безопасност при използване, носене и съхранение на пистолет",
+  },
+  {
+    id: "borchardt-c93",
+    title: "Borchardt C-93: Прародителят на модерния самозаряден пистолет",
+  },
 ];
 
 export default function TableOfContents() {
@@ -29,7 +41,18 @@ export default function TableOfContents() {
 
       <ul>
         {theoryItems.map((item) => (
-          <li key={item.id}>
+          <li
+            key={item.id}
+            style={
+              item.id === "borchardt-c93"
+                ? {
+                    marginTop: "22px",
+                    paddingTop: "18px",
+                    borderTop: "1px solid #6b5a2e",
+                  }
+                : undefined
+            }
+          >
             <a href={`#${item.id}`}>{item.title}</a>
           </li>
         ))}
