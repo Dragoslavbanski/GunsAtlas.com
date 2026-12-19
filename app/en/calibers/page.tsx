@@ -3626,7 +3626,7 @@ export default function EnglishCalibersPage() {
     src="/images/calibers/cartridges/Mauser C96.png"
     alt="Mauser C96"
     style={{
-      width: "41%",
+      width: "63%",
       height: "auto",
       display: "block",
       margin: "0 auto 30px auto",
@@ -4638,7 +4638,14 @@ export default function EnglishCalibersPage() {
     <strong>9×19 mm Parabellum</strong> would later emerge.
   </p>
 
-  <h3>Borchardt C-93</h3>
+ <h3>
+  <a
+    href="/en/pistols#borchardt-c93"
+    style={{ color: "inherit", textDecoration: "underline" }}
+  >
+    Borchardt C-93
+  </a>
+</h3>
 
   <img
     src="/images/calibers/cartridges/Borchardt C-93.png"

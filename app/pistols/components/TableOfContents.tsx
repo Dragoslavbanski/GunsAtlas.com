@@ -32,6 +32,10 @@ const theoryItems = [
     id: "borchardt-c93",
     title: "Borchardt C-93: Прародителят на модерния самозаряден пистолет",
   },
+  {
+  id: "mauser-c96",
+  title: "Mauser C96 („Дръжката на метла“): Пистолетът, който се превърна в легенда",
+},
 ];
 
 export default function TableOfContents() {

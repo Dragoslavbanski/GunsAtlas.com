@@ -11,6 +11,7 @@ type SearchItem = {
   id: string;
   title: string;
   category: string;
+  href: string;
 };
 
 function normalizeSearch(value: string): string {
@@ -28,14 +29,37 @@ export default function Hero({
 }) {
   const [query, setQuery] = useState("");
 
-  const searchItems: SearchItem[] =
-    lang === "en" ? enSearchItems : bgSearchItems;
-  console.log(
-  "Browning entries:",
-  searchItems.filter((item) =>
-    item.title.toLowerCase().includes("browning")
-  )
-);
+  const caliberItems = lang === "en" ? enSearchItems : bgSearchItems;
+
+  const pistolSearchItems: SearchItem[] =
+    lang === "en"
+      ? [
+          {
+            id: "borchardt-c93",
+            title: "Borchardt C-93",
+            category: "Pistols",
+            href: "/en/pistols#borchardt-c93",
+          },
+        ]
+      : [
+          {
+            id: "borchardt-c93",
+            title: "Borchardt C-93",
+            category: "Пистолети",
+            href: "/pistols#borchardt-c93",
+          },
+        ];
+
+  const searchItems: SearchItem[] = [
+    ...caliberItems.map((item) => ({
+      ...item,
+      href:
+        lang === "en"
+          ? `/en/calibers#${item.id}`
+          : `/calibers#${item.id}`,
+    })),
+    ...pistolSearchItems,
+  ];
 
   const normalizedQuery = normalizeSearch(query);
 
@@ -45,19 +69,18 @@ export default function Hero({
     }
 
     return searchItems
-  .filter((item) => {
-    const title = normalizeSearch(item.title).replace(/\./g, "");
-    const id = normalizeSearch(item.id).replace(/\./g, "");
-    const query = normalizedQuery.replace(/\./g, "");
+      .filter((item) => {
+        const title = normalizeSearch(item.title).replace(/\./g, "");
+        const id = normalizeSearch(item.id).replace(/\./g, "");
+        const search = normalizedQuery.replace(/\./g, "");
 
-    return title.includes(query) || id.includes(query);
-  })
-  .slice(0, 8);
-  }, [normalizedQuery, searchItems]);
+        return title.includes(search) || id.includes(search);
+      })
+      .slice(0, 8);
+  }, [normalizedQuery, lang]);
 
   function openResult(item: SearchItem) {
-    const path = lang === "en" ? "/en/calibers" : "/calibers";
-    window.location.href = `${path}#${item.id}`;
+    window.location.href = item.href;
   }
 
   function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
@@ -95,10 +118,10 @@ export default function Hero({
           </h1>
 
           <p className={styles.description}>
-  {lang === "en"
-    ? "Explore the history, development and technical characteristics of pistols, cartridges and ammunition from around the world."
-    : "Разгледайте историята, развитието и техническите характеристики на пистолети, патрони и боеприпаси от цял свят."}
-</p>
+            {lang === "en"
+              ? "Explore the history, development and technical characteristics of pistols, cartridges and ammunition from around the world."
+              : "Разгледайте историята, развитието и техническите характеристики на пистолети, патрони и боеприпаси от цял свят."}
+          </p>
 
           <form
             className={styles.search}
@@ -132,12 +155,8 @@ export default function Hero({
                 {results.length > 0 ? (
                   results.map((item) => (
                     <a
-                      key={item.id}
-                      href={
-                        lang === "en"
-                          ? `/en/calibers#${item.id}`
-                          : `/calibers#${item.id}`
-                      }
+                      key={`${item.category}-${item.id}`}
+                      href={item.href}
                       className={styles.searchResult}
                     >
                       <span className={styles.resultTitle}>

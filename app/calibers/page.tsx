@@ -3717,8 +3717,18 @@ export default function CalibersPage() {
 </p>
 
 <p>
-  Създаден за легендарния самозаряден пистолет <strong>Mauser C96</strong>,
-  той се превръща в един от най-разпознаваемите високоскоростни пистолетни
+  Създаден за легендарния самозаряден пистолет{" "}
+  <a
+    href="/pistols#mauser-c96"
+    style={{
+      color: "#d8b84c",
+      textDecoration: "underline",
+      textUnderlineOffset: "4px",
+    }}
+  >
+    <strong>Mauser C96</strong>
+  </a>
+  , той се превръща в един от най-разпознаваемите високоскоростни пистолетни
   боеприпаси на своята епоха. Високата за времето си начална скорост,
   сравнително плоската траектория и добрата пробивна способност превръщат
   <strong> 7.63×25 Mauser</strong> в необичаен и мощен пистолетен патрон.
@@ -3755,7 +3765,7 @@ export default function CalibersPage() {
   src="/images/calibers/cartridges/Mauser C96.png"
   alt="Mauser C96"
   style={{
-    width: "41%",
+    width: "63%",
     height: "auto",
     display: "block",
     margin: "0 auto 30px auto",
@@ -4821,7 +4831,14 @@ export default function CalibersPage() {
   <strong> 7.65×21 mm Parabellum</strong> и в крайна сметка
   <strong> 9×19 mm Parabellum</strong>.
 </p>
-<h3>Borchardt C-93</h3>
+<h3>
+  <a
+    href="/pistols#borchardt-c93"
+    style={{ color: "inherit", textDecoration: "underline" }}
+  >
+    Borchardt C-93
+  </a>
+</h3>
 
 <img
   src="/images/calibers/cartridges/Borchardt C-93.png"

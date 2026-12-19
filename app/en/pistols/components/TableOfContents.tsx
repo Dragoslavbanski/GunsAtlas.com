@@ -19,14 +19,21 @@ const theoryItems = [
     id: "pistol-safety-mechanisms",
     title: "Main Types of Safety Mechanisms in Pistols",
   },
-
   {
     id: "pistol-exploded-diagram",
     title: "Exploded Isometric Diagram of a Pistol",
   },
-{
-  id: "pistol-safety",
-  title: "Safety in the Use, Carrying, and Storage of Pistols",
+  {
+    id: "pistol-safety",
+    title: "Safety in the Use, Carrying, and Storage of Pistols",
+  },
+  {
+    id: "borchardt-c93",
+    title: "Borchardt C-93: The Predecessor of the Modern Semi-Automatic Pistol",
+  },
+  {
+  id: "mauser-c96",
+  title: "Mauser C96 (\"Broomhandle\"): The Pistol That Became a Legend",
 },
 ];
 
@@ -37,7 +44,18 @@ export default function TableOfContents() {
 
       <ul>
         {theoryItems.map((item) => (
-          <li key={item.id}>
+          <li
+            key={item.id}
+            style={
+              item.id === "borchardt-c93"
+                ? {
+                    marginTop: "22px",
+                    paddingTop: "18px",
+                    borderTop: "1px solid #6b5a2e",
+                  }
+                : undefined
+            }
+          >
             <a href={`#${item.id}`}>{item.title}</a>
           </li>
         ))}
